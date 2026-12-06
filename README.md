@@ -187,4 +187,4 @@ The iOS app implements all hard safety rules from the design documents:
 
 ## License
 
-MIT License - See LICENSE file for details
+Apache License 2.0 — see LICENSE.
